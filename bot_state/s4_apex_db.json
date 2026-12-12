@@ -1,0 +1,64 @@
+{
+  "upi_id": "8839433436@fam",
+  "vips": {
+    "8193376714": {
+      "plan_key": "1d",
+      "plan_label": "\ud835\udfed \u1d05\u1d00\u028f",
+      "expires_at": 1797054980.3109884,
+      "activated_at": 1797048842.793439,
+      "chat_id": 8193376714,
+      "mode": "1M",
+      "auto_on": false,
+      "expired_notified": true,
+      "name": "Piyush",
+      "username": ""
+    },
+    "8958979903": {
+      "plan_key": "30d",
+      "plan_label": "\ud835\udfef\ud835\udfec \u1d05\u1d00\u028f\ua731",
+      "expires_at": 1799646749.110111,
+      "activated_at": 1797054749.110111,
+      "chat_id": 8958979903,
+      "mode": "1M",
+      "auto_on": false,
+      "expired_notified": false,
+      "name": "\u23af\uabed\u033d\ud834\uddad \uabed\ud83d\udc90\uabed\u20dd\u302c\u20ea \ud835\udeca\uabed\u03fb\uabed\ua9ca\uabed\ua75b\u20e8\u0334\u3099\ud801\udcda\u0825\u0859\uabed\u2c9a\uabed \u2c82\uabed\u2c9e\uabed\u0eae\u1df1\u1ab3\uabed\u0eae\u1df1\u1ab3\uabed \ud80c\udce0\uabed\u081b\u0823\u1bdf",
+      "username": "IMRAN_00690"
+    }
+  },
+  "pending": {
+    "REQ-21C4": {
+      "order_id": "REQ-21C4",
+      "user_id": 8193376714,
+      "chat_id": 8193376714,
+      "name": "Atual",
+      "username": "Tggtrttytty",
+      "plan_key": "30d",
+      "price": 999,
+      "utr": "473737373737",
+      "photo_id": null,
+      "created_at": 1797055116.7675548
+    }
+  },
+  "used_utrs": [
+    "737383828228",
+    "638041742805"
+  ],
+  "known_users": {
+    "8643301899": {
+      "name": "\ud83c\udd3f\ud83c\udd38\ud83c\udd48\ud83c\udd44\ud83c\udd42\ud83c\udd37",
+      "username": "PIYUSHx_VOID",
+      "joined_at": 1797038976.9279335
+    },
+    "8193376714": {
+      "name": "Atual",
+      "username": "Tggtrttytty",
+      "joined_at": 1797048750.3651717
+    },
+    "8958979903": {
+      "name": "\u23af\uabed\u033d\ud834\uddad \uabed\ud83d\udc90\uabed\u20dd\u302c\u20ea \ud835\udeca\uabed\u03fb\uabed\ua9ca\uabed\ua75b\u20e8\u0334\u3099\ud801\udcda\u0825\u0859\uabed\u2c9a\uabed \u2c82\uabed\u2c9e\uabed\u0eae\u1df1\u1ab3\uabed\u0eae\u1df1\u1ab3\uabed \ud80c\udce0\uabed\u081b\u0823\u1bdf",
+      "username": "IMRAN_00690",
+      "joined_at": 1797053436.4836895
+    }
+  }
+}
