@@ -2,10 +2,10 @@
   "upi_id": "8839433436@fam",
   "vips": {
     "8193376714": {
-      "plan_key": "1d",
-      "plan_label": "\ud835\udfed \u1d05\u1d00\u028f",
-      "expires_at": 1797054980.3109884,
-      "activated_at": 1797048842.793439,
+      "plan_key": "custom",
+      "plan_label": "\u1d04\u1d1c\ua731\u1d1b\u1d0f\u1d0d \ud835\udfed \u1d0d\u026a\u0274",
+      "expires_at": 1797257741.638936,
+      "activated_at": 1797257681.638936,
       "chat_id": 8193376714,
       "mode": "1M",
       "auto_on": false,
