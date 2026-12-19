@@ -41,7 +41,7 @@ except ImportError:
 # =============================================================================
 BOT_TOKEN = os.environ.get(
     "BOT_TOKEN",
-    "9220820549:AAFsAqh3ec9aEgSs6vpIYVhYHfFtlrNRIS4"
+    "9073457483:AAG15pFxe6QbPSoVzRqqiNUwTq3ZeNqcUic"
 )
 
 OWNER_ID = 8643301899
