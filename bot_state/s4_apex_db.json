@@ -2,16 +2,16 @@
   "upi_id": "8839433436@fam",
   "vips": {
     "8193376714": {
-      "plan_key": "custom",
-      "plan_label": "\u1d04\u1d1c\ua731\u1d1b\u1d0f\u1d0d \ud835\udfed \u1d0d\u026a\u0274",
-      "expires_at": 1797257741.638936,
-      "activated_at": 1797257681.638936,
+      "plan_key": "1h",
+      "plan_label": "\ud835\udfed \u029c\u1d0f\u1d1c\u0280",
+      "expires_at": 1797676975.95373,
+      "activated_at": 1797673375.95373,
       "chat_id": 8193376714,
       "mode": "1M",
       "auto_on": false,
       "expired_notified": true,
-      "name": "Piyush",
-      "username": ""
+      "name": "Atual",
+      "username": "Tggtrttytty"
     },
     "8958979903": {
       "plan_key": "30d",
@@ -42,7 +42,8 @@
   },
   "used_utrs": [
     "737383828228",
-    "638041742805"
+    "638041742805",
+    "36267272727"
   ],
   "known_users": {
     "8643301899": {
